@@ -1,0 +1,132 @@
+:root {
+  color-scheme: light;
+  font-family: "SF Pro Display", "Helvetica Neue", sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(144, 224, 239, 0.45), transparent 35%),
+    linear-gradient(180deg, #f7fbff 0%, #eef5ff 100%);
+  color: #12263a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.page {
+  width: min(1080px, calc(100vw - 32px));
+  margin: 0 auto;
+  padding: 32px 0 48px;
+}
+
+.hero {
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  color: #396a93;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+}
+
+.lede {
+  max-width: 720px;
+  color: #3b556d;
+  line-height: 1.5;
+}
+
+.panel {
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(56, 87, 121, 0.12);
+  border-radius: 22px;
+  box-shadow: 0 22px 70px rgba(29, 53, 87, 0.08);
+  padding: 18px;
+  backdrop-filter: blur(14px);
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.controls label {
+  display: grid;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.controls select {
+  width: 100%;
+  border: 1px solid #c8d8ea;
+  border-radius: 14px;
+  padding: 12px 14px;
+  font-size: 1rem;
+  background: white;
+}
+
+.hint {
+  color: #486176;
+}
+
+.mirror {
+  display: grid;
+  gap: 12px;
+}
+
+.mirror-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.92rem;
+  color: #476882;
+}
+
+.mirror-frame {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 280px;
+  border-radius: 18px;
+  background:
+    linear-gradient(135deg, rgba(192, 228, 255, 0.35), rgba(235, 247, 255, 0.95));
+  overflow: hidden;
+}
+
+.mirror-frame img {
+  display: block;
+  max-width: 100%;
+  max-height: 80vh;
+  cursor: crosshair;
+}
+
+.error {
+  color: #b42318;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 640px) {
+  .page {
+    width: min(100vw - 24px, 1080px);
+    padding-top: 24px;
+  }
+
+  .panel {
+    padding: 14px;
+  }
+}
